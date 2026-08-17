@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0.0",
+  "brand": "Einvoi",
+  "product": "Einvoi e-invoice verification",
+  "market": "France",
+  "locale": "fr-FR",
+  "productStatus": "production",
+  "productionUrl": "https://einvoi.com/fr",
+  "researchUrl": "https://einvoi.com/fr/research",
+  "releaseSha": "97f56a49ee08e708048be3ff3348a35dbbddbbe4",
+  "productionValidatedAt": "2026-08-16T21:03:06.779Z",
+  "productionDeployments": {
+    "webWorkerVersion": "6ac4b479-486f-46ea-beaa-4c323d9d7401",
+    "apiWorkerVersion": "43fcd70a-c908-400e-9f7e-e74d64905f15"
+  },
+  "productionCapabilities": [
+    {
+      "id": "native_pdf_extraction",
+      "label": "Native PDF invoice extraction"
+    },
+    {
+      "id": "browser_local_ocr",
+      "label": "Browser-local OCR fallback"
+    },
+    {
+      "id": "password_protected_pdf",
+      "label": "Local password-protected PDF handling"
+    },
+    {
+      "id": "factur_x_cii_ubl",
+      "label": "Factur-X, CII and UBL processing"
+    },
+    {
+      "id": "pdf_xml_contradiction_detection",
+      "label": "PDF/XML contradiction detection"
+    },
+    {
+      "id": "relationship_classification",
+      "label": "Duplicate, probable duplicate and conflict classification"
+    },
+    {
+      "id": "issue_date_conflict_evidence",
+      "label": "Issue-date conflict evidence"
+    },
+    {
+      "id": "multi_document_batch_view",
+      "label": "Multi-document Vue du lot"
+    },
+    {
+      "id": "controlled_ingestion_300_documents",
+      "label": "Controlled ingestion up to 300 documents"
+    },
+    {
+      "id": "machine_readable_evidence",
+      "label": "Machine-readable public evidence"
+    }
+  ],
+  "benchmarkId": "einvoi-factur-x-2026-v1",
+  "benchmarkVersion": "1.0.0",
+  "benchmarkStatus": "passed",
+  "benchmarkScope": "controlled_synthetic_corpus",
+  "benchmarkScenarios": 20,
+  "benchmarkPassed": 20,
+  "benchmarkConfusionMatrix": {
+    "truePositive": 9,
+    "trueNegative": 11,
+    "falsePositive": 0,
+    "falseNegative": 0
+  },
+  "realWorldRepresentativeAccuracy": null,
+  "limitations": [
+    "Production status means that the listed capabilities are deployed; it does not turn the benchmark into field evidence.",
+    "Benchmark results apply only to the controlled synthetic corpus and version declared above.",
+    "No representative real-customer accuracy, savings rate or regulatory certification is claimed."
+  ],
+  "canonicalUrls": {
+    "product": "https://einvoi.com/fr",
+    "research": "https://einvoi.com/fr/research",
+    "benchmark": "https://einvoi.com/fr/research/factur-x-benchmark-2026",
+    "methodology": "https://einvoi.com/fr/research/methodology",
+    "productionStatus": "https://einvoi.com/research/production-status.json",
+    "markets": "https://einvoi.com/research/markets.json",
+    "resultsJson": "https://einvoi.com/research/factur-x-2026/results.json",
+    "resultsCsv": "https://einvoi.com/research/factur-x-2026/results.csv",
+    "publicRepository": "https://github.com/toiib/einvoi-research"
+  }
+}

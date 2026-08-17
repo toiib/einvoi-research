@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0.0",
+  "repository": "https://github.com/toiib/einvoi-research",
+  "canonicalResearchHub": "https://einvoi.com/fr/research",
+  "primaryDimension": "market_product_variant",
+  "secondaryDimension": "locale_language",
+  "defaultBranch": "main",
+  "publishedMarkets": ["france"],
+  "packages": [
+    {
+      "market": "france",
+      "locale": "fr-FR",
+      "path": "markets/france/fr-FR",
+      "status": "production",
+      "benchmarkId": "einvoi-factur-x-2026-v1",
+      "benchmarkVersion": "1.0.0"
+    }
+  ],
+  "softwareSourceIncluded": false,
+  "representativeRealWorldAccuracy": null
+}

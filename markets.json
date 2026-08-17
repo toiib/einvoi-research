@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "primaryDimension": "market_product_variant",
+  "secondaryDimension": "locale_language",
+  "supportedArchitecture": {
+    "marketPathPattern": "/markets/{market}/{locale}",
+    "websitePathPattern": "/{locale-path}",
+    "hreflang": "Reciprocal self-referencing alternates are published only when equivalent localized pages exist.",
+    "xDefault": "Reserved for a future global market and language selector; not emitted today.",
+    "automaticIpRedirect": false
+  },
+  "markets": [
+    {
+      "id": "france",
+      "name": "France",
+      "status": "production",
+      "primaryLocale": "fr-FR",
+      "locales": ["fr-FR"],
+      "websiteBasePath": "/fr",
+      "researchPackage": "markets/france/fr-FR"
+    }
+  ]
+}
