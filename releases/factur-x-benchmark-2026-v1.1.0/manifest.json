@@ -1,0 +1,141 @@
+{
+  "benchmarkId": "einvoi-factur-x-1.09.2-france-rfe-1.4.0.03",
+  "version": "1.1.0",
+  "scopeType": "controlled_compatibility_corpus",
+  "facturXVersion": "1.09.2",
+  "franceRfeVersion": "v1.4.0.03",
+  "xpZ12012Version": "v1.4",
+  "upstreamRepository": "https://github.com/fnfempe/France_RFE",
+  "upstreamTag": "v1.4.0.03",
+  "upstreamCommit": "a63e6b538bdaff460f17c38dc1bc5455cf1ba35a",
+  "license": "Apache-2.0",
+  "realWorldEvidence": "not_measured",
+  "certification": false,
+  "scenarios": [
+    {
+      "id": "FX1092-01",
+      "title": "Factur-X 1.09.2 EN16931 CII D22B officiel",
+      "category": "FACTUR_X_EN16931"
+    },
+    {
+      "id": "FX1092-02",
+      "title": "Factur-X 1.09.2 EXTENDED CII D22B officiel",
+      "category": "FACTUR_X_EXTENDED"
+    },
+    {
+      "id": "FX1092-03",
+      "title": "Régression CII antérieur compatible",
+      "category": "BACKWARD_COMPATIBILITY"
+    },
+    {
+      "id": "FX1092-04",
+      "title": "UBL 2.1 France RFE officiel",
+      "category": "UBL_2_1"
+    },
+    {
+      "id": "FX1092-05",
+      "title": "Contrôles EN16931",
+      "category": "EN16931"
+    },
+    {
+      "id": "FX1092-06",
+      "title": "Profil Factur-X EXTENDED",
+      "category": "EXTENDED"
+    },
+    {
+      "id": "FX1092-07",
+      "title": "Profil France RFE EXTENDED-CTC-FR",
+      "category": "EXTENDED_CTC_FR"
+    },
+    {
+      "id": "FX1092-08",
+      "title": "Sous-lignes CII sans double comptage",
+      "category": "SUB_LINES_VALID"
+    },
+    {
+      "id": "FX1092-09",
+      "title": "Sous-ligne avec parent absent",
+      "category": "SUB_LINES_INVALID"
+    },
+    {
+      "id": "FX1092-10",
+      "title": "Schéma privé BY accepté",
+      "category": "CODE_LIST_VALID"
+    },
+    {
+      "id": "FX1092-11",
+      "title": "Schéma privé invalide refusé",
+      "category": "CODE_LIST_INVALID"
+    },
+    {
+      "id": "FX1092-12",
+      "title": "Cadre de facturation français présent",
+      "category": "BR_FR_PASS"
+    },
+    {
+      "id": "FX1092-13",
+      "title": "Cadre de facturation français absent",
+      "category": "BR_FR_FAIL"
+    },
+    {
+      "id": "FX1092-14",
+      "title": "Contradiction PDF/XML",
+      "category": "PDF_XML_CONTRADICTION"
+    },
+    {
+      "id": "FX1092-15",
+      "title": "TVA multi-taux",
+      "category": "MIXED_VAT"
+    },
+    {
+      "id": "FX1092-16",
+      "title": "Remise et charge",
+      "category": "ALLOWANCE_CHARGE"
+    },
+    {
+      "id": "FX1092-17",
+      "title": "Avoir",
+      "category": "CREDIT_NOTE"
+    },
+    {
+      "id": "FX1092-18",
+      "title": "Arrondi en unités mineures",
+      "category": "ROUNDING"
+    },
+    {
+      "id": "FX1092-19",
+      "title": "Preuve obligatoire absente",
+      "category": "MISSING_MANDATORY_EVIDENCE"
+    },
+    {
+      "id": "FX1092-20",
+      "title": "XML hostile",
+      "category": "HOSTILE_XML"
+    },
+    {
+      "id": "FX1092-21",
+      "title": "Somme GROUP/DETAIL incohérente",
+      "category": "SUB_LINES_ACCOUNTING_INVALID"
+    },
+    {
+      "id": "FX1092-22",
+      "title": "Schéma privé SE limité à EXTENDED-CTC-FR",
+      "category": "CODE_LIST_PROFILE_SCOPE"
+    },
+    {
+      "id": "FX1092-23",
+      "title": "Codes de date d’exigibilité UBL/CII",
+      "category": "TAX_POINT_CODE_LIST"
+    }
+  ],
+  "sourceRevision": "0eda854e302e33c841717e47487f00112802ff81",
+  "publishedAt": "2026-08-17",
+  "scenarioCount": 23,
+  "passCount": 23,
+  "failCount": 0,
+  "confusionMatrix": null,
+  "publicCompatibilityClaim": "Einvoi a validé 23/23 scénarios contrôlés de compatibilité Factur-X 1.09.2 / France_RFE v1.4.0.03 contre les artefacts XSD, Schematron de profil et BR-FR officiels épinglés. Ce corpus contrôlé ne constitue ni une certification, ni une mesure représentative de factures clients réelles, et Einvoi n’est pas une Plateforme Agréée.",
+  "evidenceClass": "controlled_compatibility_corpus",
+  "productionStatus": "separate_from_evidence_scope",
+  "realWorldRepresentativeAccuracy": null
+}

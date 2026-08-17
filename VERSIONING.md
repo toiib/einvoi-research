@@ -5,7 +5,11 @@ The public evidence release version describes the benchmark and research package
 ## Rules
 
 - `v1.0.0` is the first frozen France evidence package.
-- A future `v1.1.0` may add controlled scenarios or evidence without redefining the existing oracle semantics.
+- `v1.1.0` adds a separate controlled compatibility corpus without redefining the existing `v1.0.0` benchmark oracle.
 - A future `v2.0.0` is required for a material benchmark methodology or oracle change.
 
-The living `main` branch may evolve. A tag and its GitHub Release are immutable citation surfaces and must not be moved or rewritten. No future tag is created by this document.
+The living `main` branch may evolve. Tags and GitHub Releases are versioned
+citation surfaces and must not be moved or rewritten. GitHub-enforced
+immutability is claimed only when the repository setting and release API report
+it. The historical v1.0.0 release predates that enforcement and remains
+preserved without rewriting.

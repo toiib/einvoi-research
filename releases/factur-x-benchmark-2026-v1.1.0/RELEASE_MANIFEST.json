@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "release": {
+    "tag": "factur-x-benchmark-2026-v1.1.0",
+    "version": "1.1.0",
+    "sourceRevision": "0eda854e302e33c841717e47487f00112802ff81",
+    "publishedAt": "2026-08-17"
+  },
+  "scopeType": "controlled_compatibility_corpus",
+  "scenarioCount": 23,
+  "passed": 23,
+  "failed": 0,
+  "confusionMatrix": null,
+  "files": [
+    "RELEASE_NOTES.md",
+    "manifest.json",
+    "methodology.md",
+    "provenance.json",
+    "results.csv",
+    "results.json",
+    "RELEASE_MANIFEST.json",
+    "SHA256SUMS.txt"
+  ]
+}

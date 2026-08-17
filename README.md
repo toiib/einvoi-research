@@ -4,7 +4,26 @@ Einvoi is a production e-invoice verification product. The currently documented 
 
 ## Latest public evidence release
 
-**Factur-X Benchmark 2026 v1.0.0** is the first frozen, immutable snapshot of the declared France evidence package.
+**Factur-X compatibility evidence v1.1.0** adds a separate 23-scenario
+controlled compatibility package for Factur-X 1.09.2 and France_RFE
+v1.4.0.03.
+
+- [Version-specific analysis](https://einvoi.com/fr/factur-x-1-09-2)
+- [GitHub Release v1.1.0](https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.1.0)
+- [Results JSON](https://einvoi.com/research/factur-x-1.09.2/results.json)
+- [Results CSV](https://einvoi.com/research/factur-x-1.09.2/results.csv)
+- [Release package](releases/factur-x-benchmark-2026-v1.1.0)
+
+The result is 23 PASS / 0 FAIL for the declared controlled scenarios. It is
+not certification, FNFE/AFNOR endorsement or representative real-customer
+accuracy. Einvoi is not a Plateforme Agréée.
+
+## Historical benchmark release
+
+**Factur-X Benchmark 2026 v1.0.0** is the first frozen, versioned snapshot of
+the declared France evidence package. GitHub reports
+`releaseImmutabilityEnforced: false` for this historical release; its tag,
+assets and citation URLs remain preserved.
 
 - [GitHub Release](https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.0.0)
 - [Canonical research page](https://einvoi.com/fr/research)
@@ -53,10 +72,12 @@ No speculative market package is published. Future packages will be added only w
 ## Evidence versioning
 
 - `v1.0.0`: first frozen France evidence package;
-- a future minor version may add controlled scenarios or evidence without redefining existing oracle semantics;
+- `v1.1.0`: separate Factur-X 1.09.2 / France_RFE v1.4.0.03 compatibility evidence;
 - a future major version is required for a material benchmark methodology or oracle change.
 
-Only `v1.0.0` is released today. The living `main` branch may receive future evidence updates; the tagged release remains the immutable citation surface. See [VERSIONING.md](VERSIONING.md).
+The living `main` branch may receive future evidence updates. Release tags
+remain versioned citation surfaces; GitHub-enforced immutability is stated only
+when the release API confirms it. See [VERSIONING.md](VERSIONING.md).
 
 ## Rights notice
 

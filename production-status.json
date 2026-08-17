@@ -13,7 +13,20 @@
     "version": "1.0.0",
     "tag": "factur-x-benchmark-2026-v1.0.0",
     "repository": "https://github.com/toiib/einvoi-research",
-    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.0.0"
+    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.0.0",
+    "releaseImmutabilityEnforced": false
+  },
+  "compatibilityEvidence": {
+    "version": "1.1.0",
+    "tag": "factur-x-benchmark-2026-v1.1.0",
+    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.1.0",
+    "releaseImmutabilityEnforced": true,
+    "scope": "controlled_compatibility_corpus",
+    "facturXVersion": "1.09.2",
+    "franceRfeVersion": "v1.4.0.03",
+    "scenarios": 23,
+    "passed": 23,
+    "failed": 0
   },
   "productionDeployments": {
     "webWorkerVersion": "6ac4b479-486f-46ea-beaa-4c323d9d7401",
@@ -89,6 +102,8 @@
     "resultsJson": "https://einvoi.com/research/factur-x-2026/results.json",
     "resultsCsv": "https://einvoi.com/research/factur-x-2026/results.csv",
     "publicRepository": "https://github.com/toiib/einvoi-research",
-    "immutableEvidenceRelease": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.0.0"
+    "versionedEvidenceRelease": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.0.0",
+    "facturX1092Compatibility": "https://einvoi.com/research/factur-x-1.09.2/results.json",
+    "facturX1092Release": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.1.0"
   }
 }
