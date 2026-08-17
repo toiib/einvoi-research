@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0.0",
+  "release": {
+    "title": "Einvoi Factur-X Benchmark 2026 — v1.0.0",
+    "version": "1.0.0",
+    "tag": "factur-x-benchmark-2026-v1.0.0",
+    "releaseDate": "2026-08-17",
+    "repository": "https://github.com/toiib/einvoi-research",
+    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.0.0",
+    "canonicalResearchUrl": "https://einvoi.com/fr/research",
+    "canonicalBenchmarkUrl": "https://einvoi.com/fr/research/factur-x-benchmark-2026"
+  },
+  "frozenFacts": {
+    "productStatus": "production",
+    "market": "France",
+    "locale": "fr-FR",
+    "benchmarkScope": "controlled_synthetic_corpus",
+    "benchmarkVersion": "1.0.0",
+    "methodologyVersion": "1.0.0",
+    "scenarios": 20,
+    "passed": 20,
+    "truePositive": 9,
+    "trueNegative": 11,
+    "falsePositive": 0,
+    "falseNegative": 0,
+    "representativeRealWorldAccuracy": null
+  },
+  "checksumAlgorithm": "SHA-256",
+  "checksumFile": "SHA256SUMS.txt",
+  "checksumFileSelfIncluded": false,
+  "fileCount": 19,
+  "files": [
+    "README.md",
+    "GLOBAL_PRODUCT_STATUS.md",
+    "research-manifest.json",
+    "production-status.json",
+    "markets.json",
+    "RESEARCH_TERMS.md",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "VERSIONING.md",
+    "RELEASE_NOTES.md",
+    "RELEASE_MANIFEST.json",
+    "SHA256SUMS.txt",
+    "markets/france/fr-FR/README.md",
+    "markets/france/fr-FR/PRODUCT_STATUS.md",
+    "markets/france/fr-FR/BENCHMARK.md",
+    "markets/france/fr-FR/METHODOLOGY.md",
+    "markets/france/fr-FR/results.json",
+    "markets/france/fr-FR/results.csv",
+    "markets/france/fr-FR/CHANGELOG.md"
+  ]
+}

@@ -2,6 +2,17 @@
 
 Einvoi is a production e-invoice verification product. The currently documented production market is France (`fr-FR`). This repository publishes concise research, benchmark, production-status and machine-readable evidence only.
 
+## Latest public evidence release
+
+**Factur-X Benchmark 2026 v1.0.0** is the first frozen, immutable snapshot of the declared France evidence package.
+
+- [GitHub Release](https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.0.0)
+- [Canonical research page](https://einvoi.com/fr/research)
+- [Canonical benchmark](https://einvoi.com/fr/research/factur-x-benchmark-2026)
+- [Methodology](https://einvoi.com/fr/research/methodology)
+- [Results JSON](https://einvoi.com/research/factur-x-2026/results.json)
+- [Results CSV](https://einvoi.com/research/factur-x-2026/results.csv)
+
 ## Current production capabilities
 
 The validated France release includes:
@@ -38,6 +49,14 @@ Current package:
 - [`markets/france/fr-FR`](markets/france/fr-FR/README.md)
 
 No speculative market package is published. Future packages will be added only when market-specific product and evidence exist.
+
+## Evidence versioning
+
+- `v1.0.0`: first frozen France evidence package;
+- a future minor version may add controlled scenarios or evidence without redefining existing oracle semantics;
+- a future major version is required for a material benchmark methodology or oracle change.
+
+Only `v1.0.0` is released today. The living `main` branch may receive future evidence updates; the tagged release remains the immutable citation surface. See [VERSIONING.md](VERSIONING.md).
 
 ## Rights notice
 

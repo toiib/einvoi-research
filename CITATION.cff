@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this public evidence package using the metadata below and retain
+  its controlled synthetic corpus limitation.
+title: "Einvoi Factur-X Benchmark 2026 — v1.0.0"
+type: dataset
+version: 1.0.0
+date-released: 2026-08-17
+authors:
+  - name: Einvoi
+repository-code: "https://github.com/toiib/einvoi-research"
+url: "https://einvoi.com/fr/research"
+abstract: >-
+  Versioned public production evidence and controlled synthetic benchmark
+  results for the documented Einvoi France market. The benchmark contains 20
+  declared scenarios and does not measure representative real-customer
+  accuracy.
+identifiers:
+  - type: url
+    value: "https://einvoi.com/fr/research/factur-x-benchmark-2026"
+    description: Canonical benchmark page

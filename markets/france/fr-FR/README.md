@@ -12,6 +12,7 @@ This is the public evidence package for the production France product variant of
 - Benchmark scope: `controlled synthetic corpus`
 - Result: `20/20` declared scenarios passed
 - Representative real-world accuracy: not measured
+- Immutable evidence release: [v1.0.0](https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.0.0)
 
 The package documents deployed capabilities and controlled evidence without asserting certification, regulatory approval or general field accuracy.
 

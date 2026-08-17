@@ -5,6 +5,12 @@
   "primaryDimension": "market_product_variant",
   "secondaryDimension": "locale_language",
   "defaultBranch": "main",
+  "evidenceRelease": {
+    "version": "1.0.0",
+    "tag": "factur-x-benchmark-2026-v1.0.0",
+    "repository": "https://github.com/toiib/einvoi-research",
+    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.0.0"
+  },
   "publishedMarkets": ["france"],
   "packages": [
     {
