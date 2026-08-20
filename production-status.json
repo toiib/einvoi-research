@@ -17,15 +17,15 @@
     "releaseImmutabilityEnforced": false
   },
   "compatibilityEvidence": {
-    "version": "1.1.0",
-    "tag": "factur-x-benchmark-2026-v1.1.0",
-    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.1.0",
+    "version": "1.2.0",
+    "tag": "factur-x-benchmark-2026-v1.2.0",
+    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.2.0",
     "releaseImmutabilityEnforced": true,
     "scope": "controlled_compatibility_corpus",
     "facturXVersion": "1.09.2",
     "franceRfeVersion": "v1.4.0.03",
-    "scenarios": 23,
-    "passed": 23,
+    "scenarios": 31,
+    "passed": 31,
     "failed": 0
   },
   "productionDeployments": {
@@ -104,6 +104,8 @@
     "publicRepository": "https://github.com/toiib/einvoi-research",
     "versionedEvidenceRelease": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.0.0",
     "facturX1092Compatibility": "https://einvoi.com/research/factur-x-1.09.2/results.json",
-    "facturX1092Release": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.1.0"
+    "facturX1092Release": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.2.0",
+    "partnerIntegration": "https://einvoi.com/fr/partenaires/integration-controle-factures",
+    "partnerOpenApi": "https://einvoi.com/einvoi-control-openapi.yaml"
   }
 }

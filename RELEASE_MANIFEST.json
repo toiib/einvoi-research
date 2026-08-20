@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "release": {
-    "title": "Einvoi Factur-X 1.09.2 compatibility evidence — v1.1.0",
-    "version": "1.1.0",
-    "tag": "factur-x-benchmark-2026-v1.1.0",
-    "releaseDate": "2026-08-17",
+    "title": "Einvoi Factur-X 1.09.2 compatibility evidence — v1.2.0",
+    "version": "1.2.0",
+    "releaseId": "factur-x-benchmark-2026-v1.2.0",
+    "releaseDate": "2026-08-20",
     "repository": "https://github.com/toiib/einvoi-research",
-    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.1.0",
+    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.2.0",
     "canonicalResearchUrl": "https://einvoi.com/fr/research",
     "canonicalCompatibilityUrl": "https://einvoi.com/fr/factur-x-1-09-2",
     "releaseImmutabilityEnforced": true
@@ -16,8 +16,8 @@
     "compatibilityScope": "controlled_compatibility_corpus",
     "facturXVersion": "1.09.2",
     "franceRfeVersion": "v1.4.0.03",
-    "scenarios": 23,
-    "passed": 23,
+    "scenarios": 31,
+    "passed": 31,
     "failed": 0,
     "confusionMatrix": null,
     "representativeRealWorldAccuracy": null,
@@ -53,7 +53,16 @@
     "releases/factur-x-benchmark-2026-v1.1.0/provenance.json",
     "releases/factur-x-benchmark-2026-v1.1.0/results.csv",
     "releases/factur-x-benchmark-2026-v1.1.0/results.json",
+    "releases/factur-x-benchmark-2026-v1.2.0/RELEASE_MANIFEST.json",
+    "releases/factur-x-benchmark-2026-v1.2.0/RELEASE_NOTES.md",
+    "releases/factur-x-benchmark-2026-v1.2.0/SHA256SUMS.txt",
+    "releases/factur-x-benchmark-2026-v1.2.0/manifest.json",
+    "releases/factur-x-benchmark-2026-v1.2.0/methodology.md",
+    "releases/factur-x-benchmark-2026-v1.2.0/official-oracle-results.json",
+    "releases/factur-x-benchmark-2026-v1.2.0/provenance.json",
+    "releases/factur-x-benchmark-2026-v1.2.0/results.csv",
+    "releases/factur-x-benchmark-2026-v1.2.0/results.json",
     "research-manifest.json"
   ],
-  "fileCount": 27
+  "fileCount": 36
 }

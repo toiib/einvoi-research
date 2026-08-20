@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "release": {
+    "id": "factur-x-benchmark-2026-v1.2.0",
+    "version": "1.2.0",
+    "sourceRevision": "aed123fd5ff28fc31af3648409a4dcc6439042ea",
+    "sourceTreeState": "committed_source_snapshot",
+    "sourceSnapshotSha256": "13524fe5b06aa0b36b88f4b5013c4da546144db2793930901ade174d14ff7e49",
+    "publishedAt": "2026-08-20",
+    "published": false,
+    "tag": "factur-x-benchmark-2026-v1.2.0",
+    "url": null
+  },
+  "scopeType": "controlled_compatibility_corpus",
+  "scenarioCount": 31,
+  "passed": 31,
+  "failed": 0,
+  "officialOracle": {
+    "validFixturesPassed": 4,
+    "publicProfileFixturesPassed": 1,
+    "negativeMutationsFailedAsExpected": 2
+  },
+  "confusionMatrix": null,
+  "files": [
+    "RELEASE_NOTES.md",
+    "manifest.json",
+    "methodology.md",
+    "official-oracle-results.json",
+    "provenance.json",
+    "results.csv",
+    "results.json",
+    "RELEASE_MANIFEST.json",
+    "SHA256SUMS.txt"
+  ]
+}

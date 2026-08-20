@@ -1,5 +1,16 @@
 # Public Evidence Changelog
 
+## 2026-08-20 — Factur-X 1.09.2 compatibility evidence v1.2.0
+
+- Expanded the controlled runtime corpus to 31 scenarios: 31 PASS / 0 FAIL.
+- Added explicit MINIMUM, BASIC WL and BASIC profile fixtures alongside EN16931 and EXTENDED coverage.
+- Added a real local PDF import with embedded CII contradiction evidence.
+- Added GROUP, DETAIL and INFORMATION sub-line controls without double counting.
+- Published a separate pinned offline oracle: four official positive fixtures,
+  one public BASIC WL profile fixture and two negative mutations.
+- Preserved the v1.0.0 and v1.1.0 release tags and artifacts unchanged.
+- Kept certification and representative real-world accuracy explicitly unclaimed.
+
 ## 2026-08-17 — Factur-X 1.09.2 compatibility evidence v1.1.0
 
 - Added 23 controlled compatibility scenarios: 23 PASS / 0 FAIL.

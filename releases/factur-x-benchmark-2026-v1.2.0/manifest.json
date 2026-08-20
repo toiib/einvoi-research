@@ -1,0 +1,183 @@
+{
+  "benchmarkId": "einvoi-factur-x-1.09.2-france-rfe-1.4.0.03",
+  "version": "1.2.0",
+  "scopeType": "controlled_compatibility_corpus",
+  "facturXVersion": "1.09.2",
+  "franceRfeVersion": "v1.4.0.03",
+  "xpZ12012Version": "v1.4",
+  "upstreamRepository": "https://github.com/fnfempe/France_RFE",
+  "upstreamTag": "v1.4.0.03",
+  "upstreamCommit": "a63e6b538bdaff460f17c38dc1bc5455cf1ba35a",
+  "license": "Apache-2.0",
+  "realWorldEvidence": "not_measured",
+  "certification": false,
+  "scenarios": [
+    {
+      "id": "FX1092-01",
+      "title": "Factur-X 1.09.2 EN16931 CII D22B officiel",
+      "category": "FACTUR_X_EN16931"
+    },
+    {
+      "id": "FX1092-02",
+      "title": "Factur-X 1.09.2 EXTENDED CII D22B officiel",
+      "category": "FACTUR_X_EXTENDED"
+    },
+    {
+      "id": "FX1092-03",
+      "title": "Régression CII antérieur compatible",
+      "category": "BACKWARD_COMPATIBILITY"
+    },
+    {
+      "id": "FX1092-04",
+      "title": "UBL 2.1 France RFE officiel",
+      "category": "UBL_2_1"
+    },
+    {
+      "id": "FX1092-05",
+      "title": "Contrôles EN16931",
+      "category": "EN16931"
+    },
+    {
+      "id": "FX1092-06",
+      "title": "Profil Factur-X EXTENDED",
+      "category": "EXTENDED"
+    },
+    {
+      "id": "FX1092-07",
+      "title": "Profil France RFE EXTENDED-CTC-FR",
+      "category": "EXTENDED_CTC_FR"
+    },
+    {
+      "id": "FX1092-08",
+      "title": "Sous-lignes CII sans double comptage",
+      "category": "SUB_LINES_VALID"
+    },
+    {
+      "id": "FX1092-09",
+      "title": "Sous-ligne avec parent absent",
+      "category": "SUB_LINES_INVALID"
+    },
+    {
+      "id": "FX1092-10",
+      "title": "Schéma privé BY accepté",
+      "category": "CODE_LIST_VALID"
+    },
+    {
+      "id": "FX1092-11",
+      "title": "Schéma privé invalide refusé",
+      "category": "CODE_LIST_INVALID"
+    },
+    {
+      "id": "FX1092-12",
+      "title": "Cadre de facturation français présent",
+      "category": "BR_FR_PASS"
+    },
+    {
+      "id": "FX1092-13",
+      "title": "Cadre de facturation français absent",
+      "category": "BR_FR_FAIL"
+    },
+    {
+      "id": "FX1092-14",
+      "title": "Contradiction PDF/XML",
+      "category": "PDF_XML_CONTRADICTION"
+    },
+    {
+      "id": "FX1092-15",
+      "title": "TVA multi-taux",
+      "category": "MIXED_VAT"
+    },
+    {
+      "id": "FX1092-16",
+      "title": "Remise et charge",
+      "category": "ALLOWANCE_CHARGE"
+    },
+    {
+      "id": "FX1092-17",
+      "title": "Avoir",
+      "category": "CREDIT_NOTE"
+    },
+    {
+      "id": "FX1092-18",
+      "title": "Arrondi en unités mineures",
+      "category": "ROUNDING"
+    },
+    {
+      "id": "FX1092-19",
+      "title": "Preuve obligatoire absente",
+      "category": "MISSING_MANDATORY_EVIDENCE"
+    },
+    {
+      "id": "FX1092-20",
+      "title": "XML hostile",
+      "category": "HOSTILE_XML"
+    },
+    {
+      "id": "FX1092-21",
+      "title": "Somme GROUP/DETAIL incohérente",
+      "category": "SUB_LINES_ACCOUNTING_INVALID"
+    },
+    {
+      "id": "FX1092-22",
+      "title": "Schéma privé SE limité à EXTENDED-CTC-FR",
+      "category": "CODE_LIST_PROFILE_SCOPE"
+    },
+    {
+      "id": "FX1092-23",
+      "title": "Codes de date d’exigibilité UBL/CII",
+      "category": "TAX_POINT_CODE_LIST"
+    },
+    {
+      "id": "FX1092-24",
+      "title": "Sous-lignes UBL sans double comptage",
+      "category": "SUB_LINES_UBL_VALID"
+    },
+    {
+      "id": "FX1092-25",
+      "title": "Sous-ligne DETAIL sans relation parent",
+      "category": "SUB_LINES_PARENT_MISSING"
+    },
+    {
+      "id": "FX1092-26",
+      "title": "Sous-ligne DETAIL rattachée à un parent non-GROUP",
+      "category": "SUB_LINES_PARENT_INVALID"
+    },
+    {
+      "id": "FX1092-27",
+      "title": "Ligne INFORMATION exclue des totaux",
+      "category": "SUB_LINES_INFORMATION_NON_MONETARY"
+    },
+    {
+      "id": "FX1092-28",
+      "title": "Somme GROUP/DETAIL UBL incohérente",
+      "category": "SUB_LINES_UBL_ACCOUNTING_INVALID"
+    },
+    {
+      "id": "FX1092-29",
+      "title": "Profil Factur-X MINIMUM dédié",
+      "category": "FACTUR_X_MINIMUM"
+    },
+    {
+      "id": "FX1092-30",
+      "title": "Profil Factur-X BASIC WL dédié via import PDF",
+      "category": "FACTUR_X_BASIC_WL"
+    },
+    {
+      "id": "FX1092-31",
+      "title": "Profil Factur-X BASIC dédié",
+      "category": "FACTUR_X_BASIC"
+    }
+  ],
+  "sourceRevision": "aed123fd5ff28fc31af3648409a4dcc6439042ea",
+  "sourceTreeState": "committed_source_snapshot",
+  "sourceSnapshotSha256": "13524fe5b06aa0b36b88f4b5013c4da546144db2793930901ade174d14ff7e49",
+  "publishedAt": "2026-08-20",
+  "scenarioCount": 31,
+  "passCount": 31,
+  "failCount": 0,
+  "confusionMatrix": null,
+  "publicCompatibilityClaim": "Einvoi a exécuté 31/31 scénarios de régression contrôlés Factur-X 1.09.2 / France_RFE v1.4.0.03. Séparément, 4 fixtures officielles ont passé XSD + Schematron de profil + BR-FR, 1 fixture publique BASIC WL a passé XSD + Schematron de profil, et 2 mutations négatives ont déclenché la règle attendue contre le commit officiel épinglé.",
+  "evidenceClass": "controlled_compatibility_corpus",
+  "productionStatus": "separate_from_evidence_scope",
+  "realWorldRepresentativeAccuracy": null
+}

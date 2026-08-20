@@ -13,14 +13,14 @@
     "releaseImmutabilityEnforced": false
   },
   "compatibilityEvidenceRelease": {
-    "version": "1.1.0",
-    "tag": "factur-x-benchmark-2026-v1.1.0",
-    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.1.0",
+    "version": "1.2.0",
+    "tag": "factur-x-benchmark-2026-v1.2.0",
+    "releaseUrl": "https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.2.0",
     "releaseImmutabilityEnforced": true,
-    "path": "releases/factur-x-benchmark-2026-v1.1.0",
+    "path": "releases/factur-x-benchmark-2026-v1.2.0",
     "scope": "controlled_compatibility_corpus",
-    "scenarioCount": 23,
-    "passed": 23,
+    "scenarioCount": 31,
+    "passed": 31,
     "failed": 0
   },
   "publishedMarkets": ["france"],

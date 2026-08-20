@@ -4,19 +4,23 @@ Einvoi is a production e-invoice verification product. The currently documented 
 
 ## Latest public evidence release
 
-**Factur-X compatibility evidence v1.1.0** adds a separate 23-scenario
-controlled compatibility package for Factur-X 1.09.2 and France_RFE
-v1.4.0.03.
+**Factur-X compatibility evidence v1.2.0** publishes 31 controlled runtime
+scenarios for Factur-X 1.09.2 and France_RFE v1.4.0.03, alongside a separate
+offline standards oracle.
 
 - [Version-specific analysis](https://einvoi.com/fr/factur-x-1-09-2)
-- [GitHub Release v1.1.0](https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.1.0)
+- [GitHub Release v1.2.0](https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.2.0)
 - [Results JSON](https://einvoi.com/research/factur-x-1.09.2/results.json)
 - [Results CSV](https://einvoi.com/research/factur-x-1.09.2/results.csv)
-- [Release package](releases/factur-x-benchmark-2026-v1.1.0)
+- [Official oracle JSON](releases/factur-x-benchmark-2026-v1.2.0/official-oracle-results.json)
+- [Release package](releases/factur-x-benchmark-2026-v1.2.0)
+- [Historical compatibility release v1.1.0](https://github.com/toiib/einvoi-research/releases/tag/factur-x-benchmark-2026-v1.1.0)
 
-The result is 23 PASS / 0 FAIL for the declared controlled scenarios. It is
-not certification, FNFE/AFNOR endorsement or representative real-customer
-accuracy. Einvoi is not a Plateforme Agréée.
+The runtime result is 31 PASS / 0 FAIL. Separately, four official fixtures
+passed XSD, profile Schematron and BR-FR checks, one public BASIC WL fixture
+passed XSD and profile Schematron checks, and two negative mutations failed as
+expected. This is not certification, FNFE/AFNOR endorsement or representative
+real-customer accuracy. Einvoi is not a Plateforme Agréée.
 
 ## Historical benchmark release
 
@@ -73,6 +77,7 @@ No speculative market package is published. Future packages will be added only w
 
 - `v1.0.0`: first frozen France evidence package;
 - `v1.1.0`: separate Factur-X 1.09.2 / France_RFE v1.4.0.03 compatibility evidence;
+- `v1.2.0`: expanded 31-scenario runtime corpus and separate pinned official oracle;
 - a future major version is required for a material benchmark methodology or oracle change.
 
 The living `main` branch may receive future evidence updates. Release tags
